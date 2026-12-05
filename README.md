@@ -45,6 +45,14 @@ flowchart TD
     F --> H[JSON report]
 ```
 
+## Related Project
+
+[Automated Deal Reporting](https://github.com/pali192/automated-deal-reporting) consumes the extractor's validated JSON directly to generate editable PowerPoint presentations and formatted Excel workbooks for corporate finance workflows.
+
+Annual Report PDF → Financial Report Extractor → Validated JSON → Automated Deal Reporting → PowerPoint & Excel
+
+You can install and run each CLI independently. The structured JSON data contract is the only integration point.
+
 ## Supported inputs
 
 - Searchable PDFs with ruled, vertically separated tables. The first header cell contains `EUR` or `USD`, optionally with `thousands` or `millions` and an `in` prefix. Remaining header cells contain one or two distinct years from 1900 through 2099 in either order. The report uses the latest observed year and includes its immediate predecessor when available.
