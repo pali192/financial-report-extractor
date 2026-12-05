@@ -1,0 +1,53 @@
+{
+  "sample-annual-report": {
+    "company_name": "Nordwerk Industrial Systems",
+    "currency": "EUR",
+    "amounts": {
+      "revenue": [48200000, 42500000],
+      "ebitda": [8100000, 6800000],
+      "ebit": [6200000, 4900000],
+      "net_income": [4100000, 3200000]
+    },
+    "percentages": {
+      "ebitda_margin": ["16.80", "16.00"],
+      "ebit_margin": ["12.86", "11.53"],
+      "net_profit_margin": ["8.51", "7.53"],
+      "revenue_growth": ["13.41"]
+    },
+    "warnings": []
+  },
+  "missing-data-report": {
+    "company_name": "Harbor Vale Logistics",
+    "currency": "USD",
+    "amounts": {
+      "revenue": [51400000, 48200000],
+      "ebitda": [null, null],
+      "ebit": [2100000, 4600000],
+      "net_income": [-1500000, 2500000]
+    },
+    "percentages": {
+      "ebitda_margin": [null, null],
+      "ebit_margin": ["4.09", "9.54"],
+      "net_profit_margin": ["-2.92", "5.19"],
+      "revenue_growth": ["6.64"]
+    },
+    "warnings": ["MISSING", "MISSING"]
+  },
+  "ambiguous-report": {
+    "company_name": "Alderbridge Materials",
+    "currency": "EUR",
+    "amounts": {
+      "revenue": [null, 68000000],
+      "ebitda": [11400000, 10000000],
+      "ebit": [8900000, 8100000],
+      "net_income": [6200000, 5600000]
+    },
+    "percentages": {
+      "ebitda_margin": [null, "14.71"],
+      "ebit_margin": [null, "11.91"],
+      "net_profit_margin": [null, "8.24"],
+      "revenue_growth": [null]
+    },
+    "warnings": ["SCOPE_EXCLUDED", "CONFLICT", "DUPLICATE"]
+  }
+}
